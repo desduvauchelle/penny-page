@@ -1,0 +1,6 @@
+{
+  "name": "penny-page",
+  "version": "0.1.0",
+  "description": "Penny Page turns any website URL into a brand-new, openable landing page — research, branding, copy, design, and a built index.html. Runs on vanilla Claude Code.",
+  "author": { "name": "Denis Duvauchelle" }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "penny",
+  "owner": { "name": "Denis Duvauchelle" },
+  "plugins": [
+    {
+      "name": "penny-page",
+      "source": "./",
+      "description": "Penny Page — turn any website URL into a brand-new, openable landing page."
+    }
+  ]
+}
